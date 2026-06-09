@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هدية العيد ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family:  Tahoma , sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    width:90%;
+    max-width:400px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+p{
+    color:#555;
+    line-height:1.8;
+}
+
+input{
+    width:80%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    margin-top:15px;
+    font-size:16px;
+    text-align:center;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1e4d;
+}
+
+#gift{
+    display:none;
+    animation:fade 1.5s;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:scale(0.8);}
+    to{opacity:1; transform:scale(1);}
+}
+
+.heart{
+    font-size:50px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="login">
+    <h1>🎁 هدية لبنوتي 🎁</h1>
+    <p>اكتبي تاريخ ميلادك لفتح المفاجأة ❤️</p>
+
+    <input type="password" id="password" placeholder="تاريخ الميلاد">
+    <br>
+    <button onclick="checkPassword()">فتح الهدية</button>
+</div>
+
+<div id="gift">
+    <div class="heart">❤️</div>
+
+    <p>
+        ربنا يخليكي ليا ي روح قلبي وميحرمنيش منك ابدا  وتفضلي جنبي العمر كله 😘💖
+        <br><br>
+        ضحكتك سعادة… وقربك راحة…
+        
+        <br><br>
+        أتمنى أيامك كلها فرح،
+        وقلبك يظل يضحك طول العمر 🌸
+        <br><br>
+      بحبك وبموت فيكي ي روح قلبي. ❤️
+<br><br>
+لاغلي بنوته ف حياتي كلها اللي من غيرها مقدرش اعيش لحظه. مقدرش اقعد يوم من غير م اسمع صوتها واطمن عليها ولو فضلت اكتب 100سنه مش هعرف اوصفلك حبك ف قلبي قد اي 😍😘
+
+    </p>
+</div>
+
+</div>
+
+<script>
+function checkPassword(){
+
+    var pass = document.getElementById("password").value;
+
+    // غيري الرقم إلى تاريخ ميلادها الحقيقي
+    if(pass === "1-1-2010"){
+
+        document.getElementById("login").style.display = "none";
+        document.getElementById("gift").style.display = "block";
+
+    } else {
+
+        alert("الباسورد غلط 💔");
+
+    }
+}
+</script>
+
+</body>
+</html>
